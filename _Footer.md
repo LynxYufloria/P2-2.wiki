@@ -3,10 +3,10 @@
 
 ## Team Members: 
 
-Gan Wee Shan 
-Nyan Lin Htoo
-Sachin Agrawal
-Rylan Loke Han Lin
+Gan Wee Shan  <br>
+Nyan Lin Htoo  <br>
+Sachin Agrawal  <br>
+Rylan Loke Han Lin  <br>
 
 
 Problem:
